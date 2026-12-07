@@ -1,6 +1,6 @@
 # Super-app framework examples
 
-The smallest useful super app on [`@superapp/framework`](../framework/README.md): one minimal shell and four small mini-apps, each showing one idea. Read these before the larger [arcade demo](../demo/README.md).
+The smallest useful super app on [`@superapp/framework`](https://github.com/AdityaGhosh2002/superapp-framework#readme): one minimal shell and four small mini-apps, each showing one idea. Read these before the larger [arcade demo](https://github.com/AdityaGhosh2002/superapp-demo#readme).
 
 <p>
   <img src="docs/screenshots/01-home.png" width="230" alt="Home: wallet, progress and clock widgets">
