@@ -1,0 +1,39 @@
+.Progress {
+  display: flex;
+  flex-direction: column;
+  padding: 16px;
+  border-radius: 12px;
+  background-color: #1c2634;
+}
+
+.Progress__label {
+  font-size: 13px;
+  color: #9db4d8;
+}
+
+.Progress__count {
+  margin-top: 4px;
+  font-size: 24px;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.Progress__track {
+  margin-top: 10px;
+  height: 6px;
+  border-radius: 3px;
+  background-color: #2c3a4f;
+}
+
+.Progress__bar {
+  height: 6px;
+  border-radius: 3px;
+  background-color: #3b6fd9;
+}
+
+.Progress__link {
+  margin-top: 10px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #8fb4ff;
+}

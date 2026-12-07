@@ -1,0 +1,28 @@
+.Clock {
+  display: flex;
+  flex-direction: column;
+  padding: 16px;
+  background-color: #1c2740;
+}
+
+.Clock__label {
+  font-size: 13px;
+  color: #a9bbe6;
+}
+
+.Clock__note {
+  margin-top: 8px;
+  font-size: 12px;
+  color: #a9bbe6;
+}
+
+.Clock__note--blocked {
+  color: #ffb4a8;
+}
+
+.Clock__time {
+  margin-top: 4px;
+  font-size: 30px;
+  font-weight: 700;
+  color: #ffffff;
+}
