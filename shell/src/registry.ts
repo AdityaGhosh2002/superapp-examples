@@ -1,5 +1,5 @@
-import { StaticRegistryClient, buildRegistryUrl } from '@superapp/framework/host';
-import type { MiniAppManifest } from '@superapp/framework';
+import { StaticRegistryClient, buildRegistryUrl } from 'lynx-superapp/host';
+import type { MiniAppManifest } from 'lynx-superapp';
 
 // There is no registry server here: the list is written into the shell.
 // The bundles are served from this computer, whose address the build preset

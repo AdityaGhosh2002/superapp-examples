@@ -1,7 +1,7 @@
 import { root } from '@lynx-js/react';
-import { SuperAppProvider } from '@superapp/framework/host';
-import type { SqlEngine } from '@superapp/framework/host';
-import { SqliteEngine } from '@superapp/framework/sqlite';
+import { SuperAppProvider } from 'lynx-superapp/host';
+import type { SqlEngine } from 'lynx-superapp/host';
+import { SqliteEngine } from 'lynx-superapp/sqlite';
 
 import { App } from './App.js';
 import { renderError, renderLoading } from './miniAppUi.js';

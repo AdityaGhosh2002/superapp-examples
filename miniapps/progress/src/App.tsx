@@ -1,5 +1,5 @@
-import type { MiniAppProps } from '@superapp/framework';
-import { useSqlQuery } from '@superapp/framework/miniapp';
+import type { MiniAppProps } from 'lynx-superapp';
+import { useSqlQuery } from 'lynx-superapp/miniapp';
 
 import './App.css';
 

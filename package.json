@@ -2,22 +2,22 @@
   "name": "superapp-examples",
   "version": "0.1.0",
   "private": true,
-  "description": "Small mini-apps and a minimal shell, each showing one part of @superapp/framework.",
+  "description": "Small mini-apps and a minimal shell, each showing one part of lynx-superapp.",
   "workspaces": [
     "shell",
     "miniapps/*"
   ],
   "scripts": {
     "build": "npm run build --workspaces --if-present",
-    "framework:update": "npm install @superapp/framework@file:../framework --install-links",
+    "framework:update": "npm install lynx-superapp@file:../framework --install-links",
     "services": "concurrently -n wallet,tasks,clock,progress \"npm run serve -w @superapp/example-wallet\" \"npm run serve -w @superapp/example-tasks\" \"npm run serve -w @superapp/example-clock\" \"npm run serve -w @superapp/example-progress\"",
     "shell": "npm run dev -w @superapp/example-shell"
   },
   "dependencies": {
-    "@superapp/framework": "file:../framework"
+    "lynx-superapp": "file:../framework"
   },
   "overrides": {
-    "@superapp/framework": "$@superapp/framework"
+    "lynx-superapp": "$lynx-superapp"
   },
   "devDependencies": {
     "concurrently": "^9.1.0"

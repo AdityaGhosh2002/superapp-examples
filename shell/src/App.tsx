@@ -1,4 +1,4 @@
-import { MiniAppView, useSuperApp } from '@superapp/framework/host';
+import { MiniAppView, useSuperApp } from 'lynx-superapp/host';
 
 import './App.css';
 
