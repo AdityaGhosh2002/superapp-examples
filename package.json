@@ -9,15 +9,11 @@
   ],
   "scripts": {
     "build": "npm run build --workspaces --if-present",
-    "framework:update": "npm install lynx-superapp@file:../framework --install-links",
     "services": "concurrently -n wallet,tasks,clock,progress \"npm run serve -w @superapp/example-wallet\" \"npm run serve -w @superapp/example-tasks\" \"npm run serve -w @superapp/example-clock\" \"npm run serve -w @superapp/example-progress\"",
     "shell": "npm run dev -w @superapp/example-shell"
   },
   "dependencies": {
-    "lynx-superapp": "file:../framework"
-  },
-  "overrides": {
-    "lynx-superapp": "$lynx-superapp"
+    "lynx-superapp": "^0.1.0"
   },
   "devDependencies": {
     "concurrently": "^9.1.0"

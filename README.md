@@ -124,7 +124,7 @@ Clock declares no permissions. Tapping it calls `host.toast(...)`, which throws 
 
 ## Running it
 
-The framework is installed from the sibling folder `../framework`.
+The framework, [`lynx-superapp`](https://www.npmjs.com/package/lynx-superapp), is installed from npm like any other dependency.
 
 ```sh
 npm install
@@ -146,5 +146,4 @@ The screenshots above were taken this way on an Android 14 emulator. It has not 
 
 ```sh
 npm run build              # builds all five projects
-npm run framework:update   # after changing ../framework: npm installs it as a copy
 ```
