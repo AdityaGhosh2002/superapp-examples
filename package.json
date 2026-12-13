@@ -13,9 +13,15 @@
     "shell": "npm run dev -w @superapp/example-shell"
   },
   "dependencies": {
-    "lynx-superapp": "^0.1.0"
+    "lynx-superapp": "^0.6.0"
   },
   "devDependencies": {
+    "@rsbuild/plugin-type-check": "^1.6.1",
     "concurrently": "^9.1.0"
+  },
+  "overrides": {
+    "svgo@^4.0.0": {
+      "css-what": "^8.1.0"
+    }
   }
 }
